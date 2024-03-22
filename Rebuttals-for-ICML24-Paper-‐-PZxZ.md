@@ -38,3 +38,9 @@ Contribution: 1: poor
 Rating: 3: Reject: For instance, a paper with technical flaws, weak evaluation, inadequate reproducibility and incompletely addressed ethical considerations.
 Confidence: 4: You are confident in your assessment, but not absolutely certain. It is unlikely, but not impossible, that you did not understand some parts of the submission or that you are unfamiliar with some pieces of related work.
 Code Of Conduct: Yes
+
+-------------------------------
+
+> No novel model or algorithm is included.
+
+Of course no novel model or algorithm is included - the novelty is in evaluation whether the concept of next-frame prediction is useful as a pretraining task akin to language modelling for inducing physics knowledge. Not every paper has to have some super fancy algorithm you wally.
